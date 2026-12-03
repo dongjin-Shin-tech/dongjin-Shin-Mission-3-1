@@ -6,3 +6,7 @@ ChatGPT와 MAKE 연동하기 동영상 - 결제까지
 https://www.youtube.com/watch?v=xC2jdN2TCyY
 
 
+
+ChatGPT와 MAKE 연동해서 음식관련 키워드를 10개 추출해서 설명 붙이기
+https://www.youtube.com/watch?v=n2f1l8M8Gms
+
