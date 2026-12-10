@@ -1,3 +1,6 @@
+MAKE로 SNS 글쓰기 완전 자동화했습니다. (트위터,링크드인,인스타 등)
+https://www.youtube.com/watch?v=US8B5LxHl7Y
+
 구글시트에서 신규 행 정보를 가져와서 GPT로 메일 작성하고 메일 초안을 구글시트로 보내 내가 그 내용을 확인하여 메일작성 완료 버튼을 내가 체크하면 행 정보 시트에서 이를 불러와서 지메이ㅏㄹ로 전송하고 전송 완료여부를 시트에 업데이트 하는 기능 
 https://www.youtube.com/watch?v=Cl6wXL_zQSo
 
